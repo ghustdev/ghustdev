@@ -26,15 +26,15 @@ I have been consistently preparing myself for the market through:
 
 <h1 align="center"></h1>
 
-- 🔭 Working on **[Acelera ZG](https://github.com/ghustdev/ZG-Hero-project) (Full Satck Developer), [TabNews Clone](https://github.com/ghustdev/tabnews-clone) (Curso.dev), [3G1B](https://github.com/ghustdev/3G1B-startup) and University Projects**
+- 🔭 Working on **[ZG Solutions](https://zgsolucoes.com.br/) (Software Engineer / Full Satck Developer), [Spring / Grails](#) (Curso.dev), [ICPC](#) and University Projects**
 
-- 🎯 Learning **Java (Spting), Groovy (Grails), TypeScript (Angular), Docker, PosgreSQL, System Design and Software Engineer for Full Stack Developer**
+- 🎯 Learning **Java (Spting), Groovy (Grails), TypeScript (Angular), Docker, PosgreSQL, System Design, Infra, Cloud and Software Engineer for Full Stack Developer**
 
-- 🎓 Collaborate on **Acelera ZG, University and Hackathons**
+- 🎓 Collaborate on **University Projects, ICPC and Hackathons**
 
-- 💬 Ask me about **Java, Groovy, C++, Full Stack and Software Engineer**
+- 💬 Ask me about **Java, Groovy, APIs, Algorithms, C++, Full Stack and Software Engineer**
 
-- 📫 How to reach me **gustavocardoso0019@gmail.com**
+- 📫 How to reach me **gustavocardoso.main@gmail.com**
 
 <h1 align="center"></h1>
 
