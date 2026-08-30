@@ -70,7 +70,7 @@ I have been consistently preparing myself for the market through:
     <img width="50" height="50" alt="image" padding="5px" src="https://github.com/user-attachments/assets/168dc452-4d31-4e43-9d1a-e3777dae2a77" />
     <img src="https://skillicons.dev/icons?i=spring,nodejs,postgres,mysql&theme=dark" />
     <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/18c2d927-11a2-49fc-a433-6bf3c6e55bca" />
-    <img width="50" height="50" alt="image" padding="5px" src="https://github.com/user-attachments/assets/c7861884-6172-4bee-870a-5d80152c2209" />
+    <!-- <img width="50" height="50" alt="image" padding="5px" src="https://github.com/user-attachments/assets/c7861884-6172-4bee-870a-5d80152c2209" /> -->
   </a>
 </p>
 <h1 align="center"></h1>
