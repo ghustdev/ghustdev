@@ -3,7 +3,8 @@
 <h1 align="center"></h1>
 
 <!-- <img width="1584" height="396" alt="Professional - Background LinkedIn" src="https://github.com/user-attachments/assets/918449e8-f4ed-43b2-b811-7e65c56d773e" /> -->
-<img width="1584" height="396" alt="Professional - Background LinkedIn" src="https://github.com/user-attachments/assets/d500cc1e-5e95-4a41-ab88-0392a910c739" />
+<!-- <img width="1584" height="396" alt="Professional - Background LinkedIn" src="https://github.com/user-attachments/assets/d500cc1e-5e95-4a41-ab88-0392a910c739" /> -->
+<img width="1584" height="396" alt="zg-solution" src="https://github.com/user-attachments/assets/c18ddaad-72a7-4ad0-ae43-3424bff26c0b" />
 
 
 <h1 align="center"></h1>
@@ -98,6 +99,8 @@ I have been consistently preparing myself for the market through:
 <div style="display: flex; align-items: center; font-size: 10px">
   <!-- <img width="1584" height="396" alt="Professional - Background LinkedIn (1)" src="https://github.com/user-attachments/assets/45438188-fb8b-44cf-8bc2-9bc2c23ee87c" /> -->
   <!-- <img width="1400" height="350" alt="image" src="https://github.com/user-attachments/assets/2c7647d1-3c5d-496b-9522-64f10e2ede53" /> -->
-  <img width="1584" height="396" alt="Professional - Background LinkedIn (1)" src="https://github.com/user-attachments/assets/97cdf41f-979a-42f5-8ad0-987f8ae2b125" />
+  <!-- <img width="1584" height="396" alt="Professional - Background LinkedIn (1)" src="https://github.com/user-attachments/assets/97cdf41f-979a-42f5-8ad0-987f8ae2b125" /> -->
+<img width="1584" height="396" alt="zg-solution" src="https://github.com/user-attachments/assets/543a5aab-1258-4b3d-bb98-5442ebb4a728" />
+
 
 </div> <br/>
