@@ -27,13 +27,13 @@ I have been consistently preparing myself for the market through:
 
 <h1 align="center"></h1>
 
-- 🔭 Working on **[ZG Solutions](https://zgsolucoes.com.br/) (Software Engineer / Full Satck Developer), [Spring / Grails](#) (Curso.dev), [ICPC](#) and University Projects**
+- 🔭 Working on **[ZG Solutions](https://zgsolucoes.com.br/) (Estágio), [Spring / Java](#) and University [Projects](https://ufg.br/)**
 
-- 🎯 Learning **Java (Spting), Groovy (Grails), TypeScript (Angular), Docker, PosgreSQL, System Design, Infra, Cloud and Software Engineer for Full Stack Developer**
+- 🎯 Learning **Java (Spting), Groovy (Grails), TypeScript (Angular), PosgreSQL, Docker, System Design and Software Engineer for Full Stack Developer**
 
-- 🎓 Collaborate on **University Projects, ICPC and Hackathons**
+- 🎓 Collaborate on **University Projects and Hackathons**
 
-- 💬 Ask me about **Java, Groovy, APIs, Algorithms, C++, Full Stack and Software Engineer**
+- 💬 Ask me about **Java, Groovy, APIs, Algorithms, System Design, Architectures, Full Stack and Software Engineer**
 
 - 📫 How to reach me **gustavocardoso.main@gmail.com**
 
